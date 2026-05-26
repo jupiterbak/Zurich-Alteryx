@@ -1,0 +1,17 @@
+incident_severity,region,Avg_days_to_settle
+Medium,EU-North,202.70
+Severe,EU-North,202.97
+Medium,EU-West,202.81
+Low,EU-West,202.70
+Severe,EU-West,201.44
+High,EU-West,201.98
+High,EU-South,201.82
+Low,EU-South,202.86
+Low,EU-East,202.35
+Medium,EU-East,202.14
+High,EU-East,201.82
+Medium,EU-South,201.78
+Severe,EU-East,207.11
+High,EU-North,202.81
+Low,EU-North,202.65
+Severe,EU-South,204.83

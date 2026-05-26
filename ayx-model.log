@@ -1,0 +1,930 @@
+2026-05-25 23:47:40,843 INFO    ayx_assisted_modeling.app.utils.setup - scaffold_flask_app: Start Assisted Modeling Migrations
+2026-05-25 23:47:40,844 INFO    ayx_assisted_modeling.app.context - create_flask_app: Starting ayx_assisted_modeling.app.context
+2026-05-25 23:47:44,009 INFO    alembic.runtime.migration - __init__: Context impl SQLiteImpl.
+2026-05-25 23:47:44,010 INFO    alembic.runtime.migration - __init__: Will assume non-transactional DDL.
+2026-05-25 23:47:44,166 INFO    alembic.runtime.migration - __init__: Context impl SQLiteImpl.
+2026-05-25 23:47:44,166 INFO    alembic.runtime.migration - __init__: Will assume non-transactional DDL.
+2026-05-25 23:47:54,055 DEBUG   telemetry - send_data: Sending data: {"schemaID": "https://git.alteryx.com/telemetry/schema-registry/raw/master/schemas/MachineLearningTools/2.json", "eventID": "c0109953-54aa-42e0-aea1-9e1c09cdd364", "createDateTime": "2026-05-25T23:47:53.359780+02:00", "workflowRunID": "", "modelID": "b1e6f5-67c5-1631-06-6e7e4dff2bf", "sessionID": "dca172-40c8-7376-8c2b-a5b81cb88fa5", "toolID": 144, "fitToolID": "22cf131-a50-ca47-7c1-463f0053c40b", "transformationConfigSet": [], "estimatorConfig": {"problemType": "Classification", "modelAlgorithm": "xgb_classifier", "modelParametersSet": [{"name": "max_depth", "value": "3"}, {"name": "learning_rate", "value": "0.1"}, {"name": "n_estimators", "value": "100"}, {"name": "gamma", "value": "0"}, {"name": "min_child_weight", "value": "1"}, {"name": "subsample", "value": "1"}, {"name": "colsample_bytree", "value": "1"}, {"name": "colsample_bylevel", "value": "1"}, {"name": "colsample_bynode", "value": "1"}, {"name": "random_state", "value": "10"}]}, "modelInfo": {"sessionType": "assisted", "targetDataType": "CATEGORICAL", "trainTime": 7.01651700000366, "numClasses": 2, "numRows": 105000, "numColumns": 10, "numBytes": 8400128}}
+2026-05-25 23:47:54,350 DEBUG   urllib3.connectionpool - _new_conn: Starting new HTTP connection (1): 127.0.0.1:5562
+2026-05-25 23:47:54,368 DEBUG   urllib3.connectionpool - _make_request: http://127.0.0.1:5562 "POST /JsonBlob HTTP/11" 200 4
+2026-05-25 23:47:58,305 DEBUG   tensorflow - <module>: Falling back to TensorFlow client; we recommended you install the Cloud TPU client directly with pip install cloud-tpu-client.
+2026-05-25 23:47:59,306 DEBUG   h5py._conv - <module>: Creating converter from 7 to 5
+2026-05-25 23:47:59,306 DEBUG   h5py._conv - <module>: Creating converter from 5 to 7
+2026-05-25 23:47:59,306 DEBUG   h5py._conv - <module>: Creating converter from 7 to 5
+2026-05-25 23:47:59,306 DEBUG   h5py._conv - <module>: Creating converter from 5 to 7
+2026-05-25 23:48:03,309 WARNING Predict134 - wrapped: high_severity_claim
+2026-05-25 23:48:03,310 WARNING Predict134 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-25 23:48:03,311 WARNING Predict134 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-25 23:48:03,311 WARNING Predict134 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-25 23:48:03,312 WARNING Predict134 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-25 23:48:03,312 WARNING Predict134 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-25 23:48:03,312 WARNING Predict134 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-25 23:48:03,313 WARNING Predict134 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-25 23:48:03,313 WARNING Predict134 - wrapped: Function get_feature_names is deprecated; get_feature_names is deprecated in 1.0 and will be removed in 1.2. Please use get_feature_names_out instead.
+2026-05-25 23:48:03,313 WARNING Predict134 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-25 23:48:03,313 WARNING Predict134 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-25 23:48:03,313 WARNING Predict134 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-25 23:48:03,313 WARNING Predict134 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-25 23:48:03,314 WARNING Predict134 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-25 23:48:03,314 WARNING Predict134 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-25 23:48:03,314 WARNING Predict134 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-25 23:48:03,314 WARNING Predict134 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-25 23:48:03,314 WARNING Predict134 - wrapped: Function get_feature_names is deprecated; get_feature_names is deprecated in 1.0 and will be removed in 1.2. Please use get_feature_names_out instead.
+2026-05-25 23:48:03,314 WARNING Predict134 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-25 23:48:05,809 INFO    Modeling - validate_dataset_memory_usage: Validating dataframe size.
+2026-05-25 23:48:05,810 DEBUG   Modeling - validate_dataset_memory_usage: Available memory: 12791947264B
+2026-05-25 23:48:05,811 DEBUG   Modeling - validate_dataset_memory_usage: Dataframe size: 27197501B
+2026-05-25 23:48:05,812 DEBUG   Modeling - validate_dataset_memory_usage: Dataframe will consume 0.21261423643092345% of available memory.
+2026-05-25 23:48:05,814 INFO    alembic.runtime.migration - __init__: Context impl SQLiteImpl.
+2026-05-25 23:48:05,815 INFO    alembic.runtime.migration - __init__: Will assume non-transactional DDL.
+2026-05-25 23:48:05,817 INFO    alembic.runtime.migration - __init__: Context impl SQLiteImpl.
+2026-05-25 23:48:05,818 INFO    alembic.runtime.migration - __init__: Will assume non-transactional DDL.
+2026-05-25 23:48:05,819 INFO    ayx_assisted_modeling.app.utils.setup - scaffold_flask_app: Start Assisted Modeling Migrations
+2026-05-25 23:48:05,819 INFO    ayx_assisted_modeling.app.context - create_flask_app: Starting ayx_assisted_modeling.app.context
+2026-05-25 23:48:05,866 INFO    alembic.runtime.migration - __init__: Context impl SQLiteImpl.
+2026-05-25 23:48:05,867 INFO    alembic.runtime.migration - __init__: Will assume non-transactional DDL.
+2026-05-25 23:48:05,886 INFO    alembic.runtime.migration - __init__: Context impl SQLiteImpl.
+2026-05-25 23:48:05,886 INFO    alembic.runtime.migration - __init__: Will assume non-transactional DDL.
+2026-05-25 23:48:15,228 DEBUG   telemetry - send_data: Sending data: {"schemaID": "https://git.alteryx.com/telemetry/schema-registry/raw/master/schemas/MachineLearningTools/2.json", "eventID": "62262ad0-8757-4cac-ba32-603fef9b7a9c", "createDateTime": "2026-05-25T23:48:14.432248+02:00", "workflowRunID": "", "modelID": "b1e6f5-67c5-1631-06-6e7e4dff2bf", "sessionID": "e10d7f-10fd-44cc-1dab-f3e4d52dcc8", "toolID": 152, "fitToolID": "22cf131-a50-ca47-7c1-463f0053c40b", "transformationConfigSet": [], "estimatorConfig": {"problemType": "Classification", "modelAlgorithm": "xgb_classifier", "modelParametersSet": [{"name": "max_depth", "value": "3"}, {"name": "learning_rate", "value": "0.1"}, {"name": "n_estimators", "value": "100"}, {"name": "gamma", "value": "0"}, {"name": "min_child_weight", "value": "1"}, {"name": "subsample", "value": "1"}, {"name": "colsample_bytree", "value": "1"}, {"name": "colsample_bylevel", "value": "1"}, {"name": "colsample_bynode", "value": "1"}, {"name": "random_state", "value": "10"}]}, "modelInfo": {"sessionType": "assisted", "targetDataType": "CATEGORICAL", "trainTime": 6.669549199999892, "numClasses": 2, "numRows": 105000, "numColumns": 12, "numBytes": 10080128}}
+2026-05-25 23:48:15,248 DEBUG   urllib3.connectionpool - _new_conn: Starting new HTTP connection (1): 127.0.0.1:5562
+2026-05-25 23:48:15,249 DEBUG   urllib3.connectionpool - _make_request: http://127.0.0.1:5562 "POST /JsonBlob HTTP/11" 200 4
+2026-05-25 23:48:16,094 WARNING Predict120 - wrapped: high_severity_claim
+2026-05-25 23:48:16,096 WARNING Predict120 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-25 23:48:16,096 WARNING Predict120 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-25 23:48:16,097 WARNING Predict120 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-25 23:48:16,098 WARNING Predict120 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-25 23:48:16,098 WARNING Predict120 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-25 23:48:16,099 WARNING Predict120 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-25 23:48:16,099 WARNING Predict120 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-25 23:48:16,100 WARNING Predict120 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-25 23:48:16,100 WARNING Predict120 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-25 23:48:16,100 WARNING Predict120 - wrapped: Function get_feature_names is deprecated; get_feature_names is deprecated in 1.0 and will be removed in 1.2. Please use get_feature_names_out instead.
+2026-05-25 23:48:16,100 WARNING Predict120 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-25 23:48:16,100 WARNING Predict120 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-25 23:48:16,100 WARNING Predict120 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-25 23:48:16,101 WARNING Predict120 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-25 23:48:16,101 WARNING Predict120 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-25 23:48:16,101 WARNING Predict120 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-25 23:48:16,101 WARNING Predict120 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-25 23:48:16,101 WARNING Predict120 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-25 23:48:16,101 WARNING Predict120 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-25 23:48:16,102 WARNING Predict120 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-25 23:48:16,102 WARNING Predict120 - wrapped: Function get_feature_names is deprecated; get_feature_names is deprecated in 1.0 and will be removed in 1.2. Please use get_feature_names_out instead.
+2026-05-25 23:48:16,102 WARNING Predict120 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 00:30:13,844 INFO    ayx_assisted_modeling.app.utils.setup - scaffold_flask_app: Start Assisted Modeling Migrations
+2026-05-26 00:30:13,844 INFO    ayx_assisted_modeling.app.context - create_flask_app: Starting ayx_assisted_modeling.app.context
+2026-05-26 00:30:17,380 INFO    alembic.runtime.migration - __init__: Context impl SQLiteImpl.
+2026-05-26 00:30:17,381 INFO    alembic.runtime.migration - __init__: Will assume non-transactional DDL.
+2026-05-26 00:30:17,665 INFO    alembic.runtime.migration - __init__: Context impl SQLiteImpl.
+2026-05-26 00:30:17,665 INFO    alembic.runtime.migration - __init__: Will assume non-transactional DDL.
+2026-05-26 00:30:28,570 DEBUG   telemetry - send_data: Sending data: {"schemaID": "https://git.alteryx.com/telemetry/schema-registry/raw/master/schemas/MachineLearningTools/2.json", "eventID": "b9574ef9-baa0-4bce-a3e0-1fc99f7e3727", "createDateTime": "2026-05-26T00:30:27.627056+02:00", "workflowRunID": "", "modelID": "b1e6f5-67c5-1631-06-6e7e4dff2bf", "sessionID": "dca172-40c8-7376-8c2b-a5b81cb88fa5", "toolID": 144, "fitToolID": "22cf131-a50-ca47-7c1-463f0053c40b", "transformationConfigSet": [], "estimatorConfig": {"problemType": "Classification", "modelAlgorithm": "xgb_classifier", "modelParametersSet": [{"name": "max_depth", "value": "3"}, {"name": "learning_rate", "value": "0.1"}, {"name": "n_estimators", "value": "100"}, {"name": "gamma", "value": "0"}, {"name": "min_child_weight", "value": "1"}, {"name": "subsample", "value": "1"}, {"name": "colsample_bytree", "value": "1"}, {"name": "colsample_bylevel", "value": "1"}, {"name": "colsample_bynode", "value": "1"}, {"name": "random_state", "value": "10"}]}, "modelInfo": {"sessionType": "assisted", "targetDataType": "CATEGORICAL", "trainTime": 7.2875071999951615, "numClasses": 2, "numRows": 105000, "numColumns": 10, "numBytes": 8400128}}
+2026-05-26 00:30:28,926 DEBUG   urllib3.connectionpool - _new_conn: Starting new HTTP connection (1): 127.0.0.1:5562
+2026-05-26 00:30:28,931 DEBUG   urllib3.connectionpool - _make_request: http://127.0.0.1:5562 "POST /JsonBlob HTTP/11" 200 4
+2026-05-26 00:30:59,999 DEBUG   tensorflow - <module>: Falling back to TensorFlow client; we recommended you install the Cloud TPU client directly with pip install cloud-tpu-client.
+2026-05-26 00:31:09,099 DEBUG   h5py._conv - <module>: Creating converter from 7 to 5
+2026-05-26 00:31:09,099 DEBUG   h5py._conv - <module>: Creating converter from 5 to 7
+2026-05-26 00:31:09,099 DEBUG   h5py._conv - <module>: Creating converter from 7 to 5
+2026-05-26 00:31:09,100 DEBUG   h5py._conv - <module>: Creating converter from 5 to 7
+2026-05-26 00:31:45,397 WARNING Predict134 - wrapped: high_severity_claim
+2026-05-26 00:31:45,399 WARNING Predict134 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 00:31:45,399 WARNING Predict134 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 00:31:45,399 WARNING Predict134 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 00:31:45,400 WARNING Predict134 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 00:31:45,401 WARNING Predict134 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 00:31:45,401 WARNING Predict134 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 00:31:45,401 WARNING Predict134 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 00:31:45,402 WARNING Predict134 - wrapped: Function get_feature_names is deprecated; get_feature_names is deprecated in 1.0 and will be removed in 1.2. Please use get_feature_names_out instead.
+2026-05-26 00:31:45,402 WARNING Predict134 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 00:31:45,402 WARNING Predict134 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 00:31:45,403 WARNING Predict134 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 00:31:45,403 WARNING Predict134 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 00:31:45,403 WARNING Predict134 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 00:31:45,404 WARNING Predict134 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 00:31:45,404 WARNING Predict134 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 00:31:45,405 WARNING Predict134 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 00:31:45,405 WARNING Predict134 - wrapped: Function get_feature_names is deprecated; get_feature_names is deprecated in 1.0 and will be removed in 1.2. Please use get_feature_names_out instead.
+2026-05-26 00:31:45,406 WARNING Predict134 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 00:31:48,211 INFO    Modeling - validate_dataset_memory_usage: Validating dataframe size.
+2026-05-26 00:31:48,213 DEBUG   Modeling - validate_dataset_memory_usage: Available memory: 14613491712B
+2026-05-26 00:31:48,213 DEBUG   Modeling - validate_dataset_memory_usage: Dataframe size: 27197501B
+2026-05-26 00:31:48,213 DEBUG   Modeling - validate_dataset_memory_usage: Dataframe will consume 0.18611226896352587% of available memory.
+2026-05-26 00:31:48,215 INFO    alembic.runtime.migration - __init__: Context impl SQLiteImpl.
+2026-05-26 00:31:48,216 INFO    alembic.runtime.migration - __init__: Will assume non-transactional DDL.
+2026-05-26 00:31:48,218 INFO    alembic.runtime.migration - __init__: Context impl SQLiteImpl.
+2026-05-26 00:31:48,219 INFO    alembic.runtime.migration - __init__: Will assume non-transactional DDL.
+2026-05-26 00:31:48,222 INFO    ayx_assisted_modeling.app.utils.setup - scaffold_flask_app: Start Assisted Modeling Migrations
+2026-05-26 00:31:48,223 INFO    ayx_assisted_modeling.app.context - create_flask_app: Starting ayx_assisted_modeling.app.context
+2026-05-26 00:31:48,280 INFO    alembic.runtime.migration - __init__: Context impl SQLiteImpl.
+2026-05-26 00:31:48,281 INFO    alembic.runtime.migration - __init__: Will assume non-transactional DDL.
+2026-05-26 00:31:48,296 INFO    alembic.runtime.migration - __init__: Context impl SQLiteImpl.
+2026-05-26 00:31:48,297 INFO    alembic.runtime.migration - __init__: Will assume non-transactional DDL.
+2026-05-26 00:31:58,913 DEBUG   telemetry - send_data: Sending data: {"schemaID": "https://git.alteryx.com/telemetry/schema-registry/raw/master/schemas/MachineLearningTools/2.json", "eventID": "a984a8a1-83b2-4ee6-b402-f4281227f4be", "createDateTime": "2026-05-26T00:31:58.027144+02:00", "workflowRunID": "", "modelID": "b1e6f5-67c5-1631-06-6e7e4dff2bf", "sessionID": "e10d7f-10fd-44cc-1dab-f3e4d52dcc8", "toolID": 152, "fitToolID": "22cf131-a50-ca47-7c1-463f0053c40b", "transformationConfigSet": [], "estimatorConfig": {"problemType": "Classification", "modelAlgorithm": "xgb_classifier", "modelParametersSet": [{"name": "max_depth", "value": "3"}, {"name": "learning_rate", "value": "0.1"}, {"name": "n_estimators", "value": "100"}, {"name": "gamma", "value": "0"}, {"name": "min_child_weight", "value": "1"}, {"name": "subsample", "value": "1"}, {"name": "colsample_bytree", "value": "1"}, {"name": "colsample_bylevel", "value": "1"}, {"name": "colsample_bynode", "value": "1"}, {"name": "random_state", "value": "10"}]}, "modelInfo": {"sessionType": "assisted", "targetDataType": "CATEGORICAL", "trainTime": 7.574386200001754, "numClasses": 2, "numRows": 105000, "numColumns": 12, "numBytes": 10080128}}
+2026-05-26 00:31:58,937 DEBUG   urllib3.connectionpool - _new_conn: Starting new HTTP connection (1): 127.0.0.1:5562
+2026-05-26 00:31:58,939 DEBUG   urllib3.connectionpool - _make_request: http://127.0.0.1:5562 "POST /JsonBlob HTTP/11" 200 4
+2026-05-26 00:32:00,097 WARNING Predict120 - wrapped: high_severity_claim
+2026-05-26 00:32:00,099 WARNING Predict120 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 00:32:00,099 WARNING Predict120 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 00:32:00,099 WARNING Predict120 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 00:32:00,100 WARNING Predict120 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 00:32:00,100 WARNING Predict120 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 00:32:00,100 WARNING Predict120 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 00:32:00,100 WARNING Predict120 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 00:32:00,101 WARNING Predict120 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 00:32:00,101 WARNING Predict120 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 00:32:00,101 WARNING Predict120 - wrapped: Function get_feature_names is deprecated; get_feature_names is deprecated in 1.0 and will be removed in 1.2. Please use get_feature_names_out instead.
+2026-05-26 00:32:00,101 WARNING Predict120 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 00:32:00,102 WARNING Predict120 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 00:32:00,102 WARNING Predict120 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 00:32:00,102 WARNING Predict120 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 00:32:00,103 WARNING Predict120 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 00:32:00,103 WARNING Predict120 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 00:32:00,103 WARNING Predict120 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 00:32:00,103 WARNING Predict120 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 00:32:00,103 WARNING Predict120 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 00:32:00,104 WARNING Predict120 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 00:32:00,104 WARNING Predict120 - wrapped: Function get_feature_names is deprecated; get_feature_names is deprecated in 1.0 and will be removed in 1.2. Please use get_feature_names_out instead.
+2026-05-26 00:32:00,104 WARNING Predict120 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 03:40:54,143 INFO    ayx_assisted_modeling.app.utils.setup - scaffold_flask_app: Start Assisted Modeling Migrations
+2026-05-26 03:40:54,143 INFO    ayx_assisted_modeling.app.context - create_flask_app: Starting ayx_assisted_modeling.app.context
+2026-05-26 03:40:57,891 INFO    alembic.runtime.migration - __init__: Context impl SQLiteImpl.
+2026-05-26 03:40:57,892 INFO    alembic.runtime.migration - __init__: Will assume non-transactional DDL.
+2026-05-26 03:40:58,092 INFO    alembic.runtime.migration - __init__: Context impl SQLiteImpl.
+2026-05-26 03:40:58,093 INFO    alembic.runtime.migration - __init__: Will assume non-transactional DDL.
+2026-05-26 03:41:11,453 DEBUG   telemetry - send_data: Sending data: {"schemaID": "https://git.alteryx.com/telemetry/schema-registry/raw/master/schemas/MachineLearningTools/2.json", "eventID": "3bf6b3e7-cffd-4b7b-b69e-c294c5bb17ec", "createDateTime": "2026-05-26T03:41:10.358969+02:00", "workflowRunID": "", "modelID": "b1e6f5-67c5-1631-06-6e7e4dff2bf", "sessionID": "e10d7f-10fd-44cc-1dab-f3e4d52dcc8", "toolID": 52, "fitToolID": "22cf131-a50-ca47-7c1-463f0053c40b", "transformationConfigSet": [], "estimatorConfig": {"problemType": "Classification", "modelAlgorithm": "xgb_classifier", "modelParametersSet": [{"name": "max_depth", "value": "3"}, {"name": "learning_rate", "value": "0.1"}, {"name": "n_estimators", "value": "100"}, {"name": "gamma", "value": "0"}, {"name": "min_child_weight", "value": "1"}, {"name": "subsample", "value": "1"}, {"name": "colsample_bytree", "value": "1"}, {"name": "colsample_bylevel", "value": "1"}, {"name": "colsample_bynode", "value": "1"}, {"name": "random_state", "value": "10"}]}, "modelInfo": {"sessionType": "assisted", "targetDataType": "CATEGORICAL", "trainTime": 9.04907600000297, "numClasses": 2, "numRows": 105000, "numColumns": 13, "numBytes": 10920128}}
+2026-05-26 03:41:11,804 DEBUG   urllib3.connectionpool - _new_conn: Starting new HTTP connection (1): 127.0.0.1:5562
+2026-05-26 03:41:11,808 DEBUG   urllib3.connectionpool - _make_request: http://127.0.0.1:5562 "POST /JsonBlob HTTP/11" 200 4
+2026-05-26 03:58:00,663 INFO    ayx_assisted_modeling.app.utils.setup - scaffold_flask_app: Start Assisted Modeling Migrations
+2026-05-26 03:58:00,663 INFO    ayx_assisted_modeling.app.context - create_flask_app: Starting ayx_assisted_modeling.app.context
+2026-05-26 03:58:01,044 INFO    alembic.runtime.migration - __init__: Context impl SQLiteImpl.
+2026-05-26 03:58:01,044 INFO    alembic.runtime.migration - __init__: Will assume non-transactional DDL.
+2026-05-26 03:58:01,066 INFO    alembic.runtime.migration - __init__: Context impl SQLiteImpl.
+2026-05-26 03:58:01,067 INFO    alembic.runtime.migration - __init__: Will assume non-transactional DDL.
+2026-05-26 04:25:02,073 INFO    ayx_assisted_modeling.app.utils.setup - scaffold_flask_app: Start Assisted Modeling Migrations
+2026-05-26 04:25:02,073 INFO    ayx_assisted_modeling.app.context - create_flask_app: Starting ayx_assisted_modeling.app.context
+2026-05-26 04:25:06,248 INFO    alembic.runtime.migration - __init__: Context impl SQLiteImpl.
+2026-05-26 04:25:06,249 INFO    alembic.runtime.migration - __init__: Will assume non-transactional DDL.
+2026-05-26 04:25:06,460 INFO    alembic.runtime.migration - __init__: Context impl SQLiteImpl.
+2026-05-26 04:25:06,461 INFO    alembic.runtime.migration - __init__: Will assume non-transactional DDL.
+2026-05-26 04:25:19,454 DEBUG   telemetry - send_data: Sending data: {"schemaID": "https://git.alteryx.com/telemetry/schema-registry/raw/master/schemas/MachineLearningTools/2.json", "eventID": "d1eaf22f-527a-4233-be34-f4e5bc81a0e9", "createDateTime": "2026-05-26T04:25:18.485268+02:00", "workflowRunID": "", "modelID": "b1e6f5-67c5-1631-06-6e7e4dff2bf", "sessionID": "e10d7f-10fd-44cc-1dab-f3e4d52dcc8", "toolID": 152, "fitToolID": "22cf131-a50-ca47-7c1-463f0053c40b", "transformationConfigSet": [], "estimatorConfig": {"problemType": "Classification", "modelAlgorithm": "xgb_classifier", "modelParametersSet": [{"name": "max_depth", "value": "3"}, {"name": "learning_rate", "value": "0.1"}, {"name": "n_estimators", "value": "100"}, {"name": "gamma", "value": "0"}, {"name": "min_child_weight", "value": "1"}, {"name": "subsample", "value": "1"}, {"name": "colsample_bytree", "value": "1"}, {"name": "colsample_bylevel", "value": "1"}, {"name": "colsample_bynode", "value": "1"}, {"name": "random_state", "value": "10"}]}, "modelInfo": {"sessionType": "assisted", "targetDataType": "CATEGORICAL", "trainTime": 9.34856469999795, "numClasses": 2, "numRows": 105000, "numColumns": 12, "numBytes": 10080128}}
+2026-05-26 04:25:19,908 DEBUG   urllib3.connectionpool - _new_conn: Starting new HTTP connection (1): 127.0.0.1:5562
+2026-05-26 04:25:19,912 DEBUG   urllib3.connectionpool - _make_request: http://127.0.0.1:5562 "POST /JsonBlob HTTP/11" 200 4
+2026-05-26 04:46:13,247 INFO    ayx_assisted_modeling.app.utils.setup - scaffold_flask_app: Start Assisted Modeling Migrations
+2026-05-26 04:46:13,248 INFO    ayx_assisted_modeling.app.context - create_flask_app: Starting ayx_assisted_modeling.app.context
+2026-05-26 04:46:13,665 INFO    alembic.runtime.migration - __init__: Context impl SQLiteImpl.
+2026-05-26 04:46:13,665 INFO    alembic.runtime.migration - __init__: Will assume non-transactional DDL.
+2026-05-26 04:46:13,695 INFO    alembic.runtime.migration - __init__: Context impl SQLiteImpl.
+2026-05-26 04:46:13,702 INFO    alembic.runtime.migration - __init__: Will assume non-transactional DDL.
+2026-05-26 04:46:26,038 DEBUG   telemetry - send_data: Sending data: {"schemaID": "https://git.alteryx.com/telemetry/schema-registry/raw/master/schemas/MachineLearningTools/2.json", "eventID": "64328ff4-5516-415f-a5ab-3f1d266d803f", "createDateTime": "2026-05-26T04:46:25.018568+02:00", "workflowRunID": "", "modelID": "4", "sessionID": "e52aff6-af28-33f5-b5db-d77f5d61a3af", "toolID": 66, "fitToolID": "86ea49b4-95ba-4b8a-940c-c219693e6b34", "transformationConfigSet": [], "estimatorConfig": {"problemType": "Classification", "modelAlgorithm": "xgb_classifier", "modelParametersSet": [{"name": "max_depth", "value": "3"}, {"name": "learning_rate", "value": "0.1"}, {"name": "n_estimators", "value": "100"}, {"name": "gamma", "value": "0"}, {"name": "min_child_weight", "value": "1"}, {"name": "subsample", "value": "1"}, {"name": "colsample_bytree", "value": "1"}, {"name": "colsample_bylevel", "value": "1"}, {"name": "colsample_bynode", "value": "1"}, {"name": "random_state", "value": "10"}]}, "modelInfo": {"sessionType": "assisted", "targetDataType": "CATEGORICAL", "trainTime": 8.75585640000645, "numClasses": 2, "numRows": 105000, "numColumns": 13, "numBytes": 10920128}}
+2026-05-26 04:46:26,084 DEBUG   urllib3.connectionpool - _new_conn: Starting new HTTP connection (1): 127.0.0.1:5562
+2026-05-26 04:46:26,087 DEBUG   urllib3.connectionpool - _make_request: http://127.0.0.1:5562 "POST /JsonBlob HTTP/11" 200 4
+2026-05-26 05:02:43,915 INFO    ayx_assisted_modeling.app.utils.setup - scaffold_flask_app: Start Assisted Modeling Migrations
+2026-05-26 05:02:43,915 INFO    ayx_assisted_modeling.app.context - create_flask_app: Starting ayx_assisted_modeling.app.context
+2026-05-26 05:02:44,317 INFO    alembic.runtime.migration - __init__: Context impl SQLiteImpl.
+2026-05-26 05:02:44,318 INFO    alembic.runtime.migration - __init__: Will assume non-transactional DDL.
+2026-05-26 05:02:44,336 INFO    alembic.runtime.migration - __init__: Context impl SQLiteImpl.
+2026-05-26 05:02:44,336 INFO    alembic.runtime.migration - __init__: Will assume non-transactional DDL.
+2026-05-26 05:02:56,499 DEBUG   telemetry - send_data: Sending data: {"schemaID": "https://git.alteryx.com/telemetry/schema-registry/raw/master/schemas/MachineLearningTools/2.json", "eventID": "6ab03862-bca8-42ea-951d-376a0c78e0b6", "createDateTime": "2026-05-26T05:02:55.518574+02:00", "workflowRunID": "", "modelID": "4", "sessionID": "e52aff6-af28-33f5-b5db-d77f5d61a3af", "toolID": 66, "fitToolID": "86ea49b4-95ba-4b8a-940c-c219693e6b34", "transformationConfigSet": [], "estimatorConfig": {"problemType": "Classification", "modelAlgorithm": "xgb_classifier", "modelParametersSet": [{"name": "max_depth", "value": "3"}, {"name": "learning_rate", "value": "0.1"}, {"name": "n_estimators", "value": "100"}, {"name": "gamma", "value": "0"}, {"name": "min_child_weight", "value": "1"}, {"name": "subsample", "value": "1"}, {"name": "colsample_bytree", "value": "1"}, {"name": "colsample_bylevel", "value": "1"}, {"name": "colsample_bynode", "value": "1"}, {"name": "random_state", "value": "10"}]}, "modelInfo": {"sessionType": "assisted", "targetDataType": "CATEGORICAL", "trainTime": 8.746983099998033, "numClasses": 2, "numRows": 105000, "numColumns": 13, "numBytes": 10920128}}
+2026-05-26 05:02:56,540 DEBUG   urllib3.connectionpool - _new_conn: Starting new HTTP connection (1): 127.0.0.1:5562
+2026-05-26 05:02:56,544 DEBUG   urllib3.connectionpool - _make_request: http://127.0.0.1:5562 "POST /JsonBlob HTTP/11" 200 4
+2026-05-26 05:08:59,818 INFO    ayx_assisted_modeling.app.utils.setup - scaffold_flask_app: Start Assisted Modeling Migrations
+2026-05-26 05:08:59,819 INFO    ayx_assisted_modeling.app.context - create_flask_app: Starting ayx_assisted_modeling.app.context
+2026-05-26 05:09:00,187 INFO    alembic.runtime.migration - __init__: Context impl SQLiteImpl.
+2026-05-26 05:09:00,188 INFO    alembic.runtime.migration - __init__: Will assume non-transactional DDL.
+2026-05-26 05:09:00,207 INFO    alembic.runtime.migration - __init__: Context impl SQLiteImpl.
+2026-05-26 05:09:00,208 INFO    alembic.runtime.migration - __init__: Will assume non-transactional DDL.
+2026-05-26 05:09:12,357 DEBUG   telemetry - send_data: Sending data: {"schemaID": "https://git.alteryx.com/telemetry/schema-registry/raw/master/schemas/MachineLearningTools/2.json", "eventID": "2c8ed05d-1b47-4635-86cc-4dc9d0918873", "createDateTime": "2026-05-26T05:09:11.304861+02:00", "workflowRunID": "", "modelID": "4", "sessionID": "e52aff6-af28-33f5-b5db-d77f5d61a3af", "toolID": 66, "fitToolID": "86ea49b4-95ba-4b8a-940c-c219693e6b34", "transformationConfigSet": [], "estimatorConfig": {"problemType": "Classification", "modelAlgorithm": "xgb_classifier", "modelParametersSet": [{"name": "max_depth", "value": "3"}, {"name": "learning_rate", "value": "0.1"}, {"name": "n_estimators", "value": "100"}, {"name": "gamma", "value": "0"}, {"name": "min_child_weight", "value": "1"}, {"name": "subsample", "value": "1"}, {"name": "colsample_bytree", "value": "1"}, {"name": "colsample_bylevel", "value": "1"}, {"name": "colsample_bynode", "value": "1"}, {"name": "random_state", "value": "10"}]}, "modelInfo": {"sessionType": "assisted", "targetDataType": "CATEGORICAL", "trainTime": 8.845996600000944, "numClasses": 2, "numRows": 105000, "numColumns": 13, "numBytes": 10920128}}
+2026-05-26 05:09:12,398 DEBUG   urllib3.connectionpool - _new_conn: Starting new HTTP connection (1): 127.0.0.1:5562
+2026-05-26 05:09:12,402 DEBUG   urllib3.connectionpool - _make_request: http://127.0.0.1:5562 "POST /JsonBlob HTTP/11" 200 4
+2026-05-26 05:09:13,053 WARNING Predict20 - wrapped: high_severity_claim
+2026-05-26 05:09:13,055 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 05:09:13,056 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 05:09:13,056 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 05:09:13,056 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 05:09:13,057 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 05:09:13,057 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 05:09:13,057 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 05:09:13,057 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 05:09:13,058 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 05:09:13,058 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 05:09:13,058 WARNING Predict20 - wrapped: Function get_feature_names is deprecated; get_feature_names is deprecated in 1.0 and will be removed in 1.2. Please use get_feature_names_out instead.
+2026-05-26 05:09:13,058 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 05:09:13,058 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 05:09:13,059 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 05:09:13,059 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 05:09:13,059 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 05:09:13,059 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 05:09:13,060 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 05:09:13,060 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 05:09:13,060 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 05:09:13,060 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 05:09:13,061 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 05:09:13,061 WARNING Predict20 - wrapped: Function get_feature_names is deprecated; get_feature_names is deprecated in 1.0 and will be removed in 1.2. Please use get_feature_names_out instead.
+2026-05-26 05:09:13,061 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 05:09:37,992 ERROR   Predict76 - wrapped: 
+Traceback (most recent call last):
+  File "C:\Program Files\Alteryx\bin\Python\envs\IntelligenceSuite_vEnv\Lib\site-packages\ais_utils\predict\serialization\metadata.py", line 40, in from_plugin_meta
+    serial_metadata = loads(pipeline_meta.description)
+  File "json\__init__.py", line 346, in loads
+  File "json\decoder.py", line 337, in decode
+  File "json\decoder.py", line 353, in raw_decode
+json.decoder.JSONDecodeError: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Program Files\Alteryx\bin\Python\envs\IntelligenceSuite_vEnv\Lib\site-packages\ais_utils\plugin_io\plugin_error_utils.py", line 40, in wrapped
+    return method(*args, **kwargs)
+  File "C:\Program Files\Alteryx\bin\Python\envs\IntelligenceSuite_vEnv\Lib\site-packages\ayx_ml_toolkit\tools\predict.py", line 70, in on_input_connection_opened
+    self.interface = self.interface.make_interface_from_placeholder()
+  File "C:\Program Files\Alteryx\bin\Python\envs\IntelligenceSuite_vEnv\Lib\site-packages\ayx_ml_toolkit\interfaces\placeholder_interface.py", line 35, in make_interface_from_placeholder
+    modeling_mode = ModelingModeSerializer.from_plugin_meta(metadata).modeling_mode
+  File "C:\Program Files\Alteryx\bin\Python\envs\IntelligenceSuite_vEnv\Lib\site-packages\ais_utils\predict\serialization\metadata.py", line 42, in from_plugin_meta
+    raise CorruptPipelineMetadataException
+ais_utils.predict.exceptions.CorruptPipelineMetadataException
+2026-05-26 05:09:38,008 ERROR   Predict76 - handle_plugin_error: The pipeline metadata is not valid. The 'Model' field must be present in the Model anchor with a 'description' containing serialized metadata.
+2026-05-26 05:46:50,730 INFO    ayx_assisted_modeling.app.utils.setup - scaffold_flask_app: Start Assisted Modeling Migrations
+2026-05-26 05:46:50,731 INFO    ayx_assisted_modeling.app.context - create_flask_app: Starting ayx_assisted_modeling.app.context
+2026-05-26 05:46:55,162 INFO    alembic.runtime.migration - __init__: Context impl SQLiteImpl.
+2026-05-26 05:46:55,162 INFO    alembic.runtime.migration - __init__: Will assume non-transactional DDL.
+2026-05-26 05:46:55,377 INFO    alembic.runtime.migration - __init__: Context impl SQLiteImpl.
+2026-05-26 05:46:55,378 INFO    alembic.runtime.migration - __init__: Will assume non-transactional DDL.
+2026-05-26 05:47:08,639 DEBUG   telemetry - send_data: Sending data: {"schemaID": "https://git.alteryx.com/telemetry/schema-registry/raw/master/schemas/MachineLearningTools/2.json", "eventID": "569c56b8-2352-4c22-8e15-bd1119ed55c8", "createDateTime": "2026-05-26T05:47:07.639064+02:00", "workflowRunID": "", "modelID": "4", "sessionID": "e52aff6-af28-33f5-b5db-d77f5d61a3af", "toolID": 66, "fitToolID": "86ea49b4-95ba-4b8a-940c-c219693e6b34", "transformationConfigSet": [], "estimatorConfig": {"problemType": "Classification", "modelAlgorithm": "xgb_classifier", "modelParametersSet": [{"name": "max_depth", "value": "3"}, {"name": "learning_rate", "value": "0.1"}, {"name": "n_estimators", "value": "100"}, {"name": "gamma", "value": "0"}, {"name": "min_child_weight", "value": "1"}, {"name": "subsample", "value": "1"}, {"name": "colsample_bytree", "value": "1"}, {"name": "colsample_bylevel", "value": "1"}, {"name": "colsample_bynode", "value": "1"}, {"name": "random_state", "value": "10"}]}, "modelInfo": {"sessionType": "assisted", "targetDataType": "CATEGORICAL", "trainTime": 9.32384109999839, "numClasses": 2, "numRows": 105000, "numColumns": 13, "numBytes": 10920128}}
+2026-05-26 05:47:09,103 DEBUG   urllib3.connectionpool - _new_conn: Starting new HTTP connection (1): 127.0.0.1:5562
+2026-05-26 05:47:09,107 DEBUG   urllib3.connectionpool - _make_request: http://127.0.0.1:5562 "POST /JsonBlob HTTP/11" 200 4
+2026-05-26 05:55:45,465 INFO    ayx_assisted_modeling.app.utils.setup - scaffold_flask_app: Start Assisted Modeling Migrations
+2026-05-26 05:55:45,465 INFO    ayx_assisted_modeling.app.context - create_flask_app: Starting ayx_assisted_modeling.app.context
+2026-05-26 05:55:45,925 INFO    alembic.runtime.migration - __init__: Context impl SQLiteImpl.
+2026-05-26 05:55:45,925 INFO    alembic.runtime.migration - __init__: Will assume non-transactional DDL.
+2026-05-26 05:55:45,949 INFO    alembic.runtime.migration - __init__: Context impl SQLiteImpl.
+2026-05-26 05:55:45,949 INFO    alembic.runtime.migration - __init__: Will assume non-transactional DDL.
+2026-05-26 05:56:01,367 DEBUG   telemetry - send_data: Sending data: {"schemaID": "https://git.alteryx.com/telemetry/schema-registry/raw/master/schemas/MachineLearningTools/2.json", "eventID": "c246ba01-0072-4f64-96cf-896d78acf582", "createDateTime": "2026-05-26T05:56:00.068859+02:00", "workflowRunID": "", "modelID": "4", "sessionID": "e52aff6-af28-33f5-b5db-d77f5d61a3af", "toolID": 66, "fitToolID": "86ea49b4-95ba-4b8a-940c-c219693e6b34", "transformationConfigSet": [], "estimatorConfig": {"problemType": "Classification", "modelAlgorithm": "xgb_classifier", "modelParametersSet": [{"name": "max_depth", "value": "3"}, {"name": "learning_rate", "value": "0.1"}, {"name": "n_estimators", "value": "100"}, {"name": "gamma", "value": "0"}, {"name": "min_child_weight", "value": "1"}, {"name": "subsample", "value": "1"}, {"name": "colsample_bytree", "value": "1"}, {"name": "colsample_bylevel", "value": "1"}, {"name": "colsample_bynode", "value": "1"}, {"name": "random_state", "value": "10"}]}, "modelInfo": {"sessionType": "assisted", "targetDataType": "CATEGORICAL", "trainTime": 10.959079100000963, "numClasses": 2, "numRows": 105000, "numColumns": 13, "numBytes": 10920128}}
+2026-05-26 05:56:01,423 DEBUG   urllib3.connectionpool - _new_conn: Starting new HTTP connection (1): 127.0.0.1:5562
+2026-05-26 05:56:01,426 DEBUG   urllib3.connectionpool - _make_request: http://127.0.0.1:5562 "POST /JsonBlob HTTP/11" 200 4
+2026-05-26 05:59:22,856 INFO    ayx_assisted_modeling.app.utils.setup - scaffold_flask_app: Start Assisted Modeling Migrations
+2026-05-26 05:59:22,857 INFO    ayx_assisted_modeling.app.context - create_flask_app: Starting ayx_assisted_modeling.app.context
+2026-05-26 05:59:23,289 INFO    alembic.runtime.migration - __init__: Context impl SQLiteImpl.
+2026-05-26 05:59:23,290 INFO    alembic.runtime.migration - __init__: Will assume non-transactional DDL.
+2026-05-26 05:59:23,312 INFO    alembic.runtime.migration - __init__: Context impl SQLiteImpl.
+2026-05-26 05:59:23,313 INFO    alembic.runtime.migration - __init__: Will assume non-transactional DDL.
+2026-05-26 05:59:38,273 DEBUG   telemetry - send_data: Sending data: {"schemaID": "https://git.alteryx.com/telemetry/schema-registry/raw/master/schemas/MachineLearningTools/2.json", "eventID": "6956555f-9387-49eb-85e1-027ef89cc023", "createDateTime": "2026-05-26T05:59:36.980881+02:00", "workflowRunID": "", "modelID": "4", "sessionID": "e52aff6-af28-33f5-b5db-d77f5d61a3af", "toolID": 66, "fitToolID": "86ea49b4-95ba-4b8a-940c-c219693e6b34", "transformationConfigSet": [], "estimatorConfig": {"problemType": "Classification", "modelAlgorithm": "xgb_classifier", "modelParametersSet": [{"name": "max_depth", "value": "3"}, {"name": "learning_rate", "value": "0.1"}, {"name": "n_estimators", "value": "100"}, {"name": "gamma", "value": "0"}, {"name": "min_child_weight", "value": "1"}, {"name": "subsample", "value": "1"}, {"name": "colsample_bytree", "value": "1"}, {"name": "colsample_bylevel", "value": "1"}, {"name": "colsample_bynode", "value": "1"}, {"name": "random_state", "value": "10"}]}, "modelInfo": {"sessionType": "assisted", "targetDataType": "CATEGORICAL", "trainTime": 10.82963380000001, "numClasses": 2, "numRows": 105000, "numColumns": 13, "numBytes": 10920128}}
+2026-05-26 05:59:38,314 DEBUG   urllib3.connectionpool - _new_conn: Starting new HTTP connection (1): 127.0.0.1:5562
+2026-05-26 05:59:38,316 DEBUG   urllib3.connectionpool - _make_request: http://127.0.0.1:5562 "POST /JsonBlob HTTP/11" 200 4
+2026-05-26 06:27:35,443 INFO    ayx_assisted_modeling.app.utils.setup - scaffold_flask_app: Start Assisted Modeling Migrations
+2026-05-26 06:27:35,444 INFO    ayx_assisted_modeling.app.context - create_flask_app: Starting ayx_assisted_modeling.app.context
+2026-05-26 06:27:40,156 INFO    alembic.runtime.migration - __init__: Context impl SQLiteImpl.
+2026-05-26 06:27:40,156 INFO    alembic.runtime.migration - __init__: Will assume non-transactional DDL.
+2026-05-26 06:27:40,407 INFO    alembic.runtime.migration - __init__: Context impl SQLiteImpl.
+2026-05-26 06:27:40,407 INFO    alembic.runtime.migration - __init__: Will assume non-transactional DDL.
+2026-05-26 06:27:57,512 DEBUG   telemetry - send_data: Sending data: {"schemaID": "https://git.alteryx.com/telemetry/schema-registry/raw/master/schemas/MachineLearningTools/2.json", "eventID": "ab1e134e-77cb-4ffd-912e-789c452f004b", "createDateTime": "2026-05-26T06:27:56.132485+02:00", "workflowRunID": "", "modelID": "b1e6f5-67c5-1631-06-6e7e4dff2bf", "sessionID": "dca172-40c8-7376-8c2b-a5b81cb88fa5", "toolID": 44, "fitToolID": "22cf131-a50-ca47-7c1-463f0053c40b", "transformationConfigSet": [], "estimatorConfig": {"problemType": "Classification", "modelAlgorithm": "xgb_classifier", "modelParametersSet": [{"name": "max_depth", "value": "3"}, {"name": "learning_rate", "value": "0.1"}, {"name": "n_estimators", "value": "100"}, {"name": "gamma", "value": "0"}, {"name": "min_child_weight", "value": "1"}, {"name": "subsample", "value": "1"}, {"name": "colsample_bytree", "value": "1"}, {"name": "colsample_bylevel", "value": "1"}, {"name": "colsample_bynode", "value": "1"}, {"name": "random_state", "value": "10"}]}, "modelInfo": {"sessionType": "assisted", "targetDataType": "CATEGORICAL", "trainTime": 12.118020399997476, "numClasses": 2, "numRows": 105000, "numColumns": 10, "numBytes": 8400128}}
+2026-05-26 06:27:57,995 DEBUG   urllib3.connectionpool - _new_conn: Starting new HTTP connection (1): 127.0.0.1:5562
+2026-05-26 06:27:57,999 DEBUG   urllib3.connectionpool - _make_request: http://127.0.0.1:5562 "POST /JsonBlob HTTP/11" 200 4
+2026-05-26 06:28:05,472 DEBUG   tensorflow - <module>: Falling back to TensorFlow client; we recommended you install the Cloud TPU client directly with pip install cloud-tpu-client.
+2026-05-26 06:28:07,337 DEBUG   h5py._conv - <module>: Creating converter from 7 to 5
+2026-05-26 06:28:07,337 DEBUG   h5py._conv - <module>: Creating converter from 5 to 7
+2026-05-26 06:28:07,337 DEBUG   h5py._conv - <module>: Creating converter from 7 to 5
+2026-05-26 06:28:07,338 DEBUG   h5py._conv - <module>: Creating converter from 5 to 7
+2026-05-26 06:28:15,048 WARNING Predict34 - wrapped: high_severity_claim
+2026-05-26 06:28:15,050 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 06:28:15,050 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 06:28:15,051 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 06:28:15,051 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 06:28:15,052 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 06:28:15,052 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 06:28:15,053 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 06:28:15,054 WARNING Predict34 - wrapped: Function get_feature_names is deprecated; get_feature_names is deprecated in 1.0 and will be removed in 1.2. Please use get_feature_names_out instead.
+2026-05-26 06:28:15,054 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 06:28:15,054 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 06:28:15,055 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 06:28:15,055 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 06:28:15,056 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 06:28:15,056 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 06:28:15,056 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 06:28:15,056 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 06:28:15,057 WARNING Predict34 - wrapped: Function get_feature_names is deprecated; get_feature_names is deprecated in 1.0 and will be removed in 1.2. Please use get_feature_names_out instead.
+2026-05-26 06:28:15,057 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 06:28:19,790 INFO    Modeling - validate_dataset_memory_usage: Validating dataframe size.
+2026-05-26 06:28:19,792 DEBUG   Modeling - validate_dataset_memory_usage: Available memory: 12327694336B
+2026-05-26 06:28:19,793 DEBUG   Modeling - validate_dataset_memory_usage: Dataframe size: 24032084B
+2026-05-26 06:28:19,794 DEBUG   Modeling - validate_dataset_memory_usage: Dataframe will consume 0.19494386659004195% of available memory.
+2026-05-26 06:28:19,798 INFO    alembic.runtime.migration - __init__: Context impl SQLiteImpl.
+2026-05-26 06:28:19,799 INFO    alembic.runtime.migration - __init__: Will assume non-transactional DDL.
+2026-05-26 06:28:19,805 INFO    alembic.runtime.migration - __init__: Context impl SQLiteImpl.
+2026-05-26 06:28:19,806 INFO    alembic.runtime.migration - __init__: Will assume non-transactional DDL.
+2026-05-26 06:28:19,810 INFO    ayx_assisted_modeling.app.utils.setup - scaffold_flask_app: Start Assisted Modeling Migrations
+2026-05-26 06:28:19,810 INFO    ayx_assisted_modeling.app.context - create_flask_app: Starting ayx_assisted_modeling.app.context
+2026-05-26 06:28:19,911 INFO    alembic.runtime.migration - __init__: Context impl SQLiteImpl.
+2026-05-26 06:28:19,911 INFO    alembic.runtime.migration - __init__: Will assume non-transactional DDL.
+2026-05-26 06:28:19,941 INFO    alembic.runtime.migration - __init__: Context impl SQLiteImpl.
+2026-05-26 06:28:19,942 INFO    alembic.runtime.migration - __init__: Will assume non-transactional DDL.
+2026-05-26 06:28:35,127 DEBUG   telemetry - send_data: Sending data: {"schemaID": "https://git.alteryx.com/telemetry/schema-registry/raw/master/schemas/MachineLearningTools/2.json", "eventID": "aab4204f-a6db-4c8d-acd9-373b37c20e96", "createDateTime": "2026-05-26T06:28:33.881168+02:00", "workflowRunID": "", "modelID": "4", "sessionID": "e52aff6-af28-33f5-b5db-d77f5d61a3af", "toolID": 66, "fitToolID": "86ea49b4-95ba-4b8a-940c-c219693e6b34", "transformationConfigSet": [], "estimatorConfig": {"problemType": "Classification", "modelAlgorithm": "xgb_classifier", "modelParametersSet": [{"name": "max_depth", "value": "3"}, {"name": "learning_rate", "value": "0.1"}, {"name": "n_estimators", "value": "100"}, {"name": "gamma", "value": "0"}, {"name": "min_child_weight", "value": "1"}, {"name": "subsample", "value": "1"}, {"name": "colsample_bytree", "value": "1"}, {"name": "colsample_bylevel", "value": "1"}, {"name": "colsample_bynode", "value": "1"}, {"name": "random_state", "value": "10"}]}, "modelInfo": {"sessionType": "assisted", "targetDataType": "CATEGORICAL", "trainTime": 10.892101700002968, "numClasses": 2, "numRows": 90000, "numColumns": 13, "numBytes": 9360128}}
+2026-05-26 06:28:35,168 DEBUG   urllib3.connectionpool - _new_conn: Starting new HTTP connection (1): 127.0.0.1:5562
+2026-05-26 06:28:35,171 DEBUG   urllib3.connectionpool - _make_request: http://127.0.0.1:5562 "POST /JsonBlob HTTP/11" 200 4
+2026-05-26 06:28:35,675 WARNING Predict20 - wrapped: high_severity_claim
+2026-05-26 06:28:35,677 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 06:28:35,677 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 06:28:35,678 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 06:28:35,678 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 06:28:35,679 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 06:28:35,679 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 06:28:35,680 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 06:28:35,680 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 06:28:35,680 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 06:28:35,681 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 06:28:35,681 WARNING Predict20 - wrapped: Function get_feature_names is deprecated; get_feature_names is deprecated in 1.0 and will be removed in 1.2. Please use get_feature_names_out instead.
+2026-05-26 06:28:35,681 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 06:28:35,682 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 06:28:35,682 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 06:28:35,694 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 06:28:35,694 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 06:28:35,695 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 06:28:35,695 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 06:28:35,695 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 06:28:35,696 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 06:28:35,696 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 06:28:35,696 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 06:28:35,697 WARNING Predict20 - wrapped: Function get_feature_names is deprecated; get_feature_names is deprecated in 1.0 and will be removed in 1.2. Please use get_feature_names_out instead.
+2026-05-26 06:28:35,697 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 07:43:17,809 INFO    ayx_assisted_modeling.app.utils.setup - scaffold_flask_app: Start Assisted Modeling Migrations
+2026-05-26 07:43:17,809 INFO    ayx_assisted_modeling.app.context - create_flask_app: Starting ayx_assisted_modeling.app.context
+2026-05-26 07:43:23,347 INFO    alembic.runtime.migration - __init__: Context impl SQLiteImpl.
+2026-05-26 07:43:23,348 INFO    alembic.runtime.migration - __init__: Will assume non-transactional DDL.
+2026-05-26 07:43:23,654 INFO    alembic.runtime.migration - __init__: Context impl SQLiteImpl.
+2026-05-26 07:43:23,655 INFO    alembic.runtime.migration - __init__: Will assume non-transactional DDL.
+2026-05-26 07:43:39,243 DEBUG   telemetry - send_data: Sending data: {"schemaID": "https://git.alteryx.com/telemetry/schema-registry/raw/master/schemas/MachineLearningTools/2.json", "eventID": "66f3dae4-35ae-42b2-a3cc-e60034dc1d8d", "createDateTime": "2026-05-26T07:43:37.962225+02:00", "workflowRunID": "", "modelID": "b1e6f5-67c5-1631-06-6e7e4dff2bf", "sessionID": "dca172-40c8-7376-8c2b-a5b81cb88fa5", "toolID": 44, "fitToolID": "22cf131-a50-ca47-7c1-463f0053c40b", "transformationConfigSet": [], "estimatorConfig": {"problemType": "Classification", "modelAlgorithm": "xgb_classifier", "modelParametersSet": [{"name": "max_depth", "value": "3"}, {"name": "learning_rate", "value": "0.1"}, {"name": "n_estimators", "value": "100"}, {"name": "gamma", "value": "0"}, {"name": "min_child_weight", "value": "1"}, {"name": "subsample", "value": "1"}, {"name": "colsample_bytree", "value": "1"}, {"name": "colsample_bylevel", "value": "1"}, {"name": "colsample_bynode", "value": "1"}, {"name": "random_state", "value": "10"}]}, "modelInfo": {"sessionType": "assisted", "targetDataType": "CATEGORICAL", "trainTime": 11.157865900007891, "numClasses": 2, "numRows": 105000, "numColumns": 10, "numBytes": 8400128}}
+2026-05-26 07:43:39,866 DEBUG   urllib3.connectionpool - _new_conn: Starting new HTTP connection (1): 127.0.0.1:5562
+2026-05-26 07:43:39,870 DEBUG   urllib3.connectionpool - _make_request: http://127.0.0.1:5562 "POST /JsonBlob HTTP/11" 200 4
+2026-05-26 07:43:47,312 DEBUG   tensorflow - <module>: Falling back to TensorFlow client; we recommended you install the Cloud TPU client directly with pip install cloud-tpu-client.
+2026-05-26 07:43:49,184 DEBUG   h5py._conv - <module>: Creating converter from 7 to 5
+2026-05-26 07:43:49,184 DEBUG   h5py._conv - <module>: Creating converter from 5 to 7
+2026-05-26 07:43:49,185 DEBUG   h5py._conv - <module>: Creating converter from 7 to 5
+2026-05-26 07:43:49,185 DEBUG   h5py._conv - <module>: Creating converter from 5 to 7
+2026-05-26 07:43:56,914 WARNING Predict34 - wrapped: high_severity_claim
+2026-05-26 07:43:56,917 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 07:43:56,917 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 07:43:56,917 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 07:43:56,917 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 07:43:56,918 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 07:43:56,918 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 07:43:56,918 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 07:43:56,919 WARNING Predict34 - wrapped: Function get_feature_names is deprecated; get_feature_names is deprecated in 1.0 and will be removed in 1.2. Please use get_feature_names_out instead.
+2026-05-26 07:43:56,919 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 07:43:56,919 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 07:43:56,920 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 07:43:56,921 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 07:43:56,921 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 07:43:56,921 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 07:43:56,922 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 07:43:56,922 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 07:43:56,922 WARNING Predict34 - wrapped: Function get_feature_names is deprecated; get_feature_names is deprecated in 1.0 and will be removed in 1.2. Please use get_feature_names_out instead.
+2026-05-26 07:43:56,923 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 07:44:01,655 INFO    Modeling - validate_dataset_memory_usage: Validating dataframe size.
+2026-05-26 07:44:01,657 DEBUG   Modeling - validate_dataset_memory_usage: Available memory: 10212114432B
+2026-05-26 07:44:01,657 DEBUG   Modeling - validate_dataset_memory_usage: Dataframe size: 24032084B
+2026-05-26 07:44:01,657 DEBUG   Modeling - validate_dataset_memory_usage: Dataframe will consume 0.2353291687047167% of available memory.
+2026-05-26 07:44:01,662 INFO    alembic.runtime.migration - __init__: Context impl SQLiteImpl.
+2026-05-26 07:44:01,662 INFO    alembic.runtime.migration - __init__: Will assume non-transactional DDL.
+2026-05-26 07:44:01,668 INFO    alembic.runtime.migration - __init__: Context impl SQLiteImpl.
+2026-05-26 07:44:01,669 INFO    alembic.runtime.migration - __init__: Will assume non-transactional DDL.
+2026-05-26 07:44:01,674 INFO    ayx_assisted_modeling.app.utils.setup - scaffold_flask_app: Start Assisted Modeling Migrations
+2026-05-26 07:44:01,674 INFO    ayx_assisted_modeling.app.context - create_flask_app: Starting ayx_assisted_modeling.app.context
+2026-05-26 07:44:01,770 INFO    alembic.runtime.migration - __init__: Context impl SQLiteImpl.
+2026-05-26 07:44:01,771 INFO    alembic.runtime.migration - __init__: Will assume non-transactional DDL.
+2026-05-26 07:44:01,801 INFO    alembic.runtime.migration - __init__: Context impl SQLiteImpl.
+2026-05-26 07:44:01,802 INFO    alembic.runtime.migration - __init__: Will assume non-transactional DDL.
+2026-05-26 07:44:16,875 DEBUG   telemetry - send_data: Sending data: {"schemaID": "https://git.alteryx.com/telemetry/schema-registry/raw/master/schemas/MachineLearningTools/2.json", "eventID": "575b143f-9dc2-4689-a0f6-62b2c6dc99a2", "createDateTime": "2026-05-26T07:44:15.487411+02:00", "workflowRunID": "", "modelID": "4", "sessionID": "e52aff6-af28-33f5-b5db-d77f5d61a3af", "toolID": 66, "fitToolID": "86ea49b4-95ba-4b8a-940c-c219693e6b34", "transformationConfigSet": [], "estimatorConfig": {"problemType": "Classification", "modelAlgorithm": "xgb_classifier", "modelParametersSet": [{"name": "max_depth", "value": "3"}, {"name": "learning_rate", "value": "0.1"}, {"name": "n_estimators", "value": "100"}, {"name": "gamma", "value": "0"}, {"name": "min_child_weight", "value": "1"}, {"name": "subsample", "value": "1"}, {"name": "colsample_bytree", "value": "1"}, {"name": "colsample_bylevel", "value": "1"}, {"name": "colsample_bynode", "value": "1"}, {"name": "random_state", "value": "10"}]}, "modelInfo": {"sessionType": "assisted", "targetDataType": "CATEGORICAL", "trainTime": 10.6200886000006, "numClasses": 2, "numRows": 90000, "numColumns": 13, "numBytes": 9360128}}
+2026-05-26 07:44:16,913 DEBUG   urllib3.connectionpool - _new_conn: Starting new HTTP connection (1): 127.0.0.1:5562
+2026-05-26 07:44:16,916 DEBUG   urllib3.connectionpool - _make_request: http://127.0.0.1:5562 "POST /JsonBlob HTTP/11" 200 4
+2026-05-26 07:44:17,566 WARNING Predict20 - wrapped: high_severity_claim
+2026-05-26 07:44:17,568 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 07:44:17,568 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 07:44:17,569 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 07:44:17,569 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 07:44:17,570 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 07:44:17,570 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 07:44:17,570 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 07:44:17,571 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 07:44:17,571 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 07:44:17,572 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 07:44:17,573 WARNING Predict20 - wrapped: Function get_feature_names is deprecated; get_feature_names is deprecated in 1.0 and will be removed in 1.2. Please use get_feature_names_out instead.
+2026-05-26 07:44:17,573 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 07:44:17,575 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 07:44:17,575 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 07:44:17,575 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 07:44:17,575 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 07:44:17,576 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 07:44:17,576 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 07:44:17,576 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 07:44:17,577 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 07:44:17,577 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 07:44:17,578 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 07:44:17,578 WARNING Predict20 - wrapped: Function get_feature_names is deprecated; get_feature_names is deprecated in 1.0 and will be removed in 1.2. Please use get_feature_names_out instead.
+2026-05-26 07:44:17,579 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:34:27,315 INFO    ayx_assisted_modeling.app.utils.setup - scaffold_flask_app: Start Assisted Modeling Migrations
+2026-05-26 09:34:27,317 INFO    ayx_assisted_modeling.app.context - create_flask_app: Starting ayx_assisted_modeling.app.context
+2026-05-26 09:34:30,117 INFO    alembic.runtime.migration - __init__: Context impl SQLiteImpl.
+2026-05-26 09:34:30,117 INFO    alembic.runtime.migration - __init__: Will assume non-transactional DDL.
+2026-05-26 09:34:30,269 INFO    alembic.runtime.migration - __init__: Context impl SQLiteImpl.
+2026-05-26 09:34:30,270 INFO    alembic.runtime.migration - __init__: Will assume non-transactional DDL.
+2026-05-26 09:34:47,582 DEBUG   telemetry - send_data: Sending data: {"schemaID": "https://git.alteryx.com/telemetry/schema-registry/raw/master/schemas/MachineLearningTools/2.json", "eventID": "0c162d01-f9e4-4410-b02e-cd68095d5c11", "createDateTime": "2026-05-26T09:34:46.107900+02:00", "workflowRunID": "", "modelID": "b1e6f5-67c5-1631-06-6e7e4dff2bf", "sessionID": "dca172-40c8-7376-8c2b-a5b81cb88fa5", "toolID": 44, "fitToolID": "22cf131-a50-ca47-7c1-463f0053c40b", "transformationConfigSet": [], "estimatorConfig": {"problemType": "Classification", "modelAlgorithm": "xgb_classifier", "modelParametersSet": [{"name": "max_depth", "value": "3"}, {"name": "learning_rate", "value": "0.1"}, {"name": "n_estimators", "value": "100"}, {"name": "gamma", "value": "0"}, {"name": "min_child_weight", "value": "1"}, {"name": "subsample", "value": "1"}, {"name": "colsample_bytree", "value": "1"}, {"name": "colsample_bylevel", "value": "1"}, {"name": "colsample_bynode", "value": "1"}, {"name": "random_state", "value": "10"}]}, "modelInfo": {"sessionType": "assisted", "targetDataType": "CATEGORICAL", "trainTime": 12.44210529999691, "numClasses": 2, "numRows": 105000, "numColumns": 10, "numBytes": 8400128}}
+2026-05-26 09:34:48,187 DEBUG   urllib3.connectionpool - _new_conn: Starting new HTTP connection (1): 127.0.0.1:5562
+2026-05-26 09:34:48,191 DEBUG   urllib3.connectionpool - _make_request: http://127.0.0.1:5562 "POST /JsonBlob HTTP/11" 200 4
+2026-05-26 09:34:56,634 DEBUG   tensorflow - <module>: Falling back to TensorFlow client; we recommended you install the Cloud TPU client directly with pip install cloud-tpu-client.
+2026-05-26 09:34:59,367 DEBUG   h5py._conv - <module>: Creating converter from 7 to 5
+2026-05-26 09:34:59,367 DEBUG   h5py._conv - <module>: Creating converter from 5 to 7
+2026-05-26 09:34:59,368 DEBUG   h5py._conv - <module>: Creating converter from 7 to 5
+2026-05-26 09:34:59,368 DEBUG   h5py._conv - <module>: Creating converter from 5 to 7
+2026-05-26 09:35:07,807 WARNING Predict34 - wrapped: high_severity_claim
+2026-05-26 09:35:07,810 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:35:07,810 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:35:07,811 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:35:07,811 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:35:07,811 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:35:07,812 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:35:07,812 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:35:07,813 WARNING Predict34 - wrapped: Function get_feature_names is deprecated; get_feature_names is deprecated in 1.0 and will be removed in 1.2. Please use get_feature_names_out instead.
+2026-05-26 09:35:07,813 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:35:07,813 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:35:07,814 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:35:07,814 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:35:07,814 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:35:07,815 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:35:07,815 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:35:07,816 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:35:07,816 WARNING Predict34 - wrapped: Function get_feature_names is deprecated; get_feature_names is deprecated in 1.0 and will be removed in 1.2. Please use get_feature_names_out instead.
+2026-05-26 09:35:07,816 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:35:13,535 INFO    Modeling - validate_dataset_memory_usage: Validating dataframe size.
+2026-05-26 09:35:13,537 DEBUG   Modeling - validate_dataset_memory_usage: Available memory: 8373899264B
+2026-05-26 09:35:13,537 DEBUG   Modeling - validate_dataset_memory_usage: Dataframe size: 24032084B
+2026-05-26 09:35:13,538 DEBUG   Modeling - validate_dataset_memory_usage: Dataframe will consume 0.28698797588019326% of available memory.
+2026-05-26 09:35:13,544 INFO    alembic.runtime.migration - __init__: Context impl SQLiteImpl.
+2026-05-26 09:35:13,545 INFO    alembic.runtime.migration - __init__: Will assume non-transactional DDL.
+2026-05-26 09:35:13,550 INFO    alembic.runtime.migration - __init__: Context impl SQLiteImpl.
+2026-05-26 09:35:13,551 INFO    alembic.runtime.migration - __init__: Will assume non-transactional DDL.
+2026-05-26 09:35:13,560 INFO    ayx_assisted_modeling.app.utils.setup - scaffold_flask_app: Start Assisted Modeling Migrations
+2026-05-26 09:35:13,562 INFO    ayx_assisted_modeling.app.context - create_flask_app: Starting ayx_assisted_modeling.app.context
+2026-05-26 09:35:13,674 INFO    alembic.runtime.migration - __init__: Context impl SQLiteImpl.
+2026-05-26 09:35:13,674 INFO    alembic.runtime.migration - __init__: Will assume non-transactional DDL.
+2026-05-26 09:35:13,708 INFO    alembic.runtime.migration - __init__: Context impl SQLiteImpl.
+2026-05-26 09:35:13,708 INFO    alembic.runtime.migration - __init__: Will assume non-transactional DDL.
+2026-05-26 09:35:31,360 DEBUG   telemetry - send_data: Sending data: {"schemaID": "https://git.alteryx.com/telemetry/schema-registry/raw/master/schemas/MachineLearningTools/2.json", "eventID": "7bf36c22-d780-473f-89f3-77da93924be1", "createDateTime": "2026-05-26T09:35:29.887780+02:00", "workflowRunID": "", "modelID": "4", "sessionID": "e52aff6-af28-33f5-b5db-d77f5d61a3af", "toolID": 66, "fitToolID": "86ea49b4-95ba-4b8a-940c-c219693e6b34", "transformationConfigSet": [], "estimatorConfig": {"problemType": "Classification", "modelAlgorithm": "xgb_classifier", "modelParametersSet": [{"name": "max_depth", "value": "3"}, {"name": "learning_rate", "value": "0.1"}, {"name": "n_estimators", "value": "100"}, {"name": "gamma", "value": "0"}, {"name": "min_child_weight", "value": "1"}, {"name": "subsample", "value": "1"}, {"name": "colsample_bytree", "value": "1"}, {"name": "colsample_bylevel", "value": "1"}, {"name": "colsample_bynode", "value": "1"}, {"name": "random_state", "value": "10"}]}, "modelInfo": {"sessionType": "assisted", "targetDataType": "CATEGORICAL", "trainTime": 12.231522999994922, "numClasses": 2, "numRows": 90000, "numColumns": 13, "numBytes": 9360128}}
+2026-05-26 09:35:31,398 DEBUG   urllib3.connectionpool - _new_conn: Starting new HTTP connection (1): 127.0.0.1:5562
+2026-05-26 09:35:31,401 DEBUG   urllib3.connectionpool - _make_request: http://127.0.0.1:5562 "POST /JsonBlob HTTP/11" 200 4
+2026-05-26 09:35:32,080 WARNING Predict20 - wrapped: high_severity_claim
+2026-05-26 09:35:32,082 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:35:32,082 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:35:32,084 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:35:32,084 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:35:32,084 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:35:32,085 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:35:32,085 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:35:32,085 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:35:32,085 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:35:32,085 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:35:32,086 WARNING Predict20 - wrapped: Function get_feature_names is deprecated; get_feature_names is deprecated in 1.0 and will be removed in 1.2. Please use get_feature_names_out instead.
+2026-05-26 09:35:32,086 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:35:32,087 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:35:32,087 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:35:32,088 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:35:32,088 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:35:32,088 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:35:32,089 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:35:32,089 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:35:32,089 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:35:32,089 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:35:32,090 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:35:32,090 WARNING Predict20 - wrapped: Function get_feature_names is deprecated; get_feature_names is deprecated in 1.0 and will be removed in 1.2. Please use get_feature_names_out instead.
+2026-05-26 09:35:32,090 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:43:38,118 INFO    ayx_assisted_modeling.app.utils.setup - scaffold_flask_app: Start Assisted Modeling Migrations
+2026-05-26 09:43:38,119 INFO    ayx_assisted_modeling.app.context - create_flask_app: Starting ayx_assisted_modeling.app.context
+2026-05-26 09:43:42,037 INFO    alembic.runtime.migration - __init__: Context impl SQLiteImpl.
+2026-05-26 09:43:42,037 INFO    alembic.runtime.migration - __init__: Will assume non-transactional DDL.
+2026-05-26 09:43:42,220 INFO    alembic.runtime.migration - __init__: Context impl SQLiteImpl.
+2026-05-26 09:43:42,221 INFO    alembic.runtime.migration - __init__: Will assume non-transactional DDL.
+2026-05-26 09:43:54,313 DEBUG   telemetry - send_data: Sending data: {"schemaID": "https://git.alteryx.com/telemetry/schema-registry/raw/master/schemas/MachineLearningTools/2.json", "eventID": "1fb6f539-2da5-4bdf-ad89-c20029e444de", "createDateTime": "2026-05-26T09:43:53.365413+02:00", "workflowRunID": "", "modelID": "b1e6f5-67c5-1631-06-6e7e4dff2bf", "sessionID": "dca172-40c8-7376-8c2b-a5b81cb88fa5", "toolID": 44, "fitToolID": "22cf131-a50-ca47-7c1-463f0053c40b", "transformationConfigSet": [], "estimatorConfig": {"problemType": "Classification", "modelAlgorithm": "xgb_classifier", "modelParametersSet": [{"name": "max_depth", "value": "3"}, {"name": "learning_rate", "value": "0.1"}, {"name": "n_estimators", "value": "100"}, {"name": "gamma", "value": "0"}, {"name": "min_child_weight", "value": "1"}, {"name": "subsample", "value": "1"}, {"name": "colsample_bytree", "value": "1"}, {"name": "colsample_bylevel", "value": "1"}, {"name": "colsample_bynode", "value": "1"}, {"name": "random_state", "value": "10"}]}, "modelInfo": {"sessionType": "assisted", "targetDataType": "CATEGORICAL", "trainTime": 8.512597399996594, "numClasses": 2, "numRows": 105000, "numColumns": 10, "numBytes": 8400128}}
+2026-05-26 09:43:54,673 DEBUG   urllib3.connectionpool - _new_conn: Starting new HTTP connection (1): 127.0.0.1:5562
+2026-05-26 09:43:54,676 DEBUG   urllib3.connectionpool - _make_request: http://127.0.0.1:5562 "POST /JsonBlob HTTP/11" 200 4
+2026-05-26 09:44:26,595 DEBUG   tensorflow - <module>: Falling back to TensorFlow client; we recommended you install the Cloud TPU client directly with pip install cloud-tpu-client.
+2026-05-26 09:44:36,372 DEBUG   h5py._conv - <module>: Creating converter from 7 to 5
+2026-05-26 09:44:36,372 DEBUG   h5py._conv - <module>: Creating converter from 5 to 7
+2026-05-26 09:44:36,373 DEBUG   h5py._conv - <module>: Creating converter from 7 to 5
+2026-05-26 09:44:36,373 DEBUG   h5py._conv - <module>: Creating converter from 5 to 7
+2026-05-26 09:45:15,210 WARNING Predict34 - wrapped: high_severity_claim
+2026-05-26 09:45:15,212 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:45:15,213 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:45:15,213 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:45:15,213 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:45:15,214 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:45:15,214 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:45:15,215 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:45:15,215 WARNING Predict34 - wrapped: Function get_feature_names is deprecated; get_feature_names is deprecated in 1.0 and will be removed in 1.2. Please use get_feature_names_out instead.
+2026-05-26 09:45:15,215 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:45:15,216 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:45:15,216 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:45:15,216 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:45:15,216 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:45:15,217 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:45:15,217 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:45:15,217 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:45:15,218 WARNING Predict34 - wrapped: Function get_feature_names is deprecated; get_feature_names is deprecated in 1.0 and will be removed in 1.2. Please use get_feature_names_out instead.
+2026-05-26 09:45:15,218 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:45:18,696 INFO    Modeling - validate_dataset_memory_usage: Validating dataframe size.
+2026-05-26 09:45:18,697 DEBUG   Modeling - validate_dataset_memory_usage: Available memory: 13608284160B
+2026-05-26 09:45:18,698 DEBUG   Modeling - validate_dataset_memory_usage: Dataframe size: 24032084B
+2026-05-26 09:45:18,698 DEBUG   Modeling - validate_dataset_memory_usage: Dataframe will consume 0.17659892839862626% of available memory.
+2026-05-26 09:45:18,702 INFO    alembic.runtime.migration - __init__: Context impl SQLiteImpl.
+2026-05-26 09:45:18,703 INFO    alembic.runtime.migration - __init__: Will assume non-transactional DDL.
+2026-05-26 09:45:18,707 INFO    alembic.runtime.migration - __init__: Context impl SQLiteImpl.
+2026-05-26 09:45:18,708 INFO    alembic.runtime.migration - __init__: Will assume non-transactional DDL.
+2026-05-26 09:45:18,711 INFO    ayx_assisted_modeling.app.utils.setup - scaffold_flask_app: Start Assisted Modeling Migrations
+2026-05-26 09:45:18,712 INFO    ayx_assisted_modeling.app.context - create_flask_app: Starting ayx_assisted_modeling.app.context
+2026-05-26 09:45:18,791 INFO    alembic.runtime.migration - __init__: Context impl SQLiteImpl.
+2026-05-26 09:45:18,791 INFO    alembic.runtime.migration - __init__: Will assume non-transactional DDL.
+2026-05-26 09:45:18,814 INFO    alembic.runtime.migration - __init__: Context impl SQLiteImpl.
+2026-05-26 09:45:18,814 INFO    alembic.runtime.migration - __init__: Will assume non-transactional DDL.
+2026-05-26 09:45:29,992 DEBUG   telemetry - send_data: Sending data: {"schemaID": "https://git.alteryx.com/telemetry/schema-registry/raw/master/schemas/MachineLearningTools/2.json", "eventID": "f42a3cf1-5537-4d6f-ac47-cab9a5380908", "createDateTime": "2026-05-26T09:45:28.879261+02:00", "workflowRunID": "", "modelID": "4", "sessionID": "e52aff6-af28-33f5-b5db-d77f5d61a3af", "toolID": 66, "fitToolID": "86ea49b4-95ba-4b8a-940c-c219693e6b34", "transformationConfigSet": [], "estimatorConfig": {"problemType": "Classification", "modelAlgorithm": "xgb_classifier", "modelParametersSet": [{"name": "max_depth", "value": "3"}, {"name": "learning_rate", "value": "0.1"}, {"name": "n_estimators", "value": "100"}, {"name": "gamma", "value": "0"}, {"name": "min_child_weight", "value": "1"}, {"name": "subsample", "value": "1"}, {"name": "colsample_bytree", "value": "1"}, {"name": "colsample_bylevel", "value": "1"}, {"name": "colsample_bynode", "value": "1"}, {"name": "random_state", "value": "10"}]}, "modelInfo": {"sessionType": "assisted", "targetDataType": "CATEGORICAL", "trainTime": 7.872692499993718, "numClasses": 2, "numRows": 90000, "numColumns": 13, "numBytes": 9360128}}
+2026-05-26 09:45:30,035 DEBUG   urllib3.connectionpool - _new_conn: Starting new HTTP connection (1): 127.0.0.1:5562
+2026-05-26 09:45:30,039 DEBUG   urllib3.connectionpool - _make_request: http://127.0.0.1:5562 "POST /JsonBlob HTTP/11" 200 4
+2026-05-26 09:45:30,515 WARNING Predict20 - wrapped: high_severity_claim
+2026-05-26 09:45:30,517 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:45:30,517 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:45:30,518 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:45:30,519 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:45:30,519 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:45:30,519 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:45:30,519 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:45:30,520 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:45:30,520 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:45:30,521 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:45:30,522 WARNING Predict20 - wrapped: Function get_feature_names is deprecated; get_feature_names is deprecated in 1.0 and will be removed in 1.2. Please use get_feature_names_out instead.
+2026-05-26 09:45:30,523 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:45:30,523 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:45:30,524 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:45:30,524 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:45:30,524 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:45:30,525 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:45:30,525 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:45:30,525 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:45:30,526 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:45:30,526 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:45:30,527 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 09:45:30,527 WARNING Predict20 - wrapped: Function get_feature_names is deprecated; get_feature_names is deprecated in 1.0 and will be removed in 1.2. Please use get_feature_names_out instead.
+2026-05-26 09:45:30,528 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 10:03:25,610 INFO    ayx_assisted_modeling.app.utils.setup - scaffold_flask_app: Start Assisted Modeling Migrations
+2026-05-26 10:03:25,610 INFO    ayx_assisted_modeling.app.context - create_flask_app: Starting ayx_assisted_modeling.app.context
+2026-05-26 10:03:31,662 INFO    alembic.runtime.migration - __init__: Context impl SQLiteImpl.
+2026-05-26 10:03:31,663 INFO    alembic.runtime.migration - __init__: Will assume non-transactional DDL.
+2026-05-26 10:03:31,967 INFO    alembic.runtime.migration - __init__: Context impl SQLiteImpl.
+2026-05-26 10:03:31,968 INFO    alembic.runtime.migration - __init__: Will assume non-transactional DDL.
+2026-05-26 10:03:48,595 DEBUG   telemetry - send_data: Sending data: {"schemaID": "https://git.alteryx.com/telemetry/schema-registry/raw/master/schemas/MachineLearningTools/2.json", "eventID": "a1d45e4c-7a23-416a-9f43-6b787d1dcfd5", "createDateTime": "2026-05-26T10:03:47.157438+02:00", "workflowRunID": "", "modelID": "b1e6f5-67c5-1631-06-6e7e4dff2bf", "sessionID": "dca172-40c8-7376-8c2b-a5b81cb88fa5", "toolID": 44, "fitToolID": "22cf131-a50-ca47-7c1-463f0053c40b", "transformationConfigSet": [], "estimatorConfig": {"problemType": "Classification", "modelAlgorithm": "xgb_classifier", "modelParametersSet": [{"name": "max_depth", "value": "3"}, {"name": "learning_rate", "value": "0.1"}, {"name": "n_estimators", "value": "100"}, {"name": "gamma", "value": "0"}, {"name": "min_child_weight", "value": "1"}, {"name": "subsample", "value": "1"}, {"name": "colsample_bytree", "value": "1"}, {"name": "colsample_bylevel", "value": "1"}, {"name": "colsample_bynode", "value": "1"}, {"name": "random_state", "value": "10"}]}, "modelInfo": {"sessionType": "assisted", "targetDataType": "CATEGORICAL", "trainTime": 11.461076300009154, "numClasses": 2, "numRows": 105000, "numColumns": 10, "numBytes": 8400128}}
+2026-05-26 10:03:49,189 DEBUG   urllib3.connectionpool - _new_conn: Starting new HTTP connection (1): 127.0.0.1:5562
+2026-05-26 10:03:49,193 DEBUG   urllib3.connectionpool - _make_request: http://127.0.0.1:5562 "POST /JsonBlob HTTP/11" 200 4
+2026-05-26 10:04:35,871 DEBUG   tensorflow - <module>: Falling back to TensorFlow client; we recommended you install the Cloud TPU client directly with pip install cloud-tpu-client.
+2026-05-26 10:04:50,594 DEBUG   h5py._conv - <module>: Creating converter from 7 to 5
+2026-05-26 10:04:50,595 DEBUG   h5py._conv - <module>: Creating converter from 5 to 7
+2026-05-26 10:04:50,595 DEBUG   h5py._conv - <module>: Creating converter from 7 to 5
+2026-05-26 10:04:50,595 DEBUG   h5py._conv - <module>: Creating converter from 5 to 7
+2026-05-26 10:05:45,709 WARNING Predict34 - wrapped: high_severity_claim
+2026-05-26 10:05:45,711 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 10:05:45,711 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 10:05:45,712 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 10:05:45,712 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 10:05:45,713 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 10:05:45,714 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 10:05:45,714 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 10:05:45,715 WARNING Predict34 - wrapped: Function get_feature_names is deprecated; get_feature_names is deprecated in 1.0 and will be removed in 1.2. Please use get_feature_names_out instead.
+2026-05-26 10:05:45,715 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 10:05:45,716 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 10:05:45,717 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 10:05:45,717 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 10:05:45,717 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 10:05:45,719 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 10:05:45,719 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 10:05:45,719 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 10:05:45,720 WARNING Predict34 - wrapped: Function get_feature_names is deprecated; get_feature_names is deprecated in 1.0 and will be removed in 1.2. Please use get_feature_names_out instead.
+2026-05-26 10:05:45,721 WARNING Predict34 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 10:05:50,536 INFO    Modeling - validate_dataset_memory_usage: Validating dataframe size.
+2026-05-26 10:05:50,538 DEBUG   Modeling - validate_dataset_memory_usage: Available memory: 13231763456B
+2026-05-26 10:05:50,538 DEBUG   Modeling - validate_dataset_memory_usage: Dataframe size: 24032084B
+2026-05-26 10:05:50,539 DEBUG   Modeling - validate_dataset_memory_usage: Dataframe will consume 0.1816241960485059% of available memory.
+2026-05-26 10:05:50,543 INFO    alembic.runtime.migration - __init__: Context impl SQLiteImpl.
+2026-05-26 10:05:50,543 INFO    alembic.runtime.migration - __init__: Will assume non-transactional DDL.
+2026-05-26 10:05:50,548 INFO    alembic.runtime.migration - __init__: Context impl SQLiteImpl.
+2026-05-26 10:05:50,548 INFO    alembic.runtime.migration - __init__: Will assume non-transactional DDL.
+2026-05-26 10:05:50,553 INFO    ayx_assisted_modeling.app.utils.setup - scaffold_flask_app: Start Assisted Modeling Migrations
+2026-05-26 10:05:50,553 INFO    ayx_assisted_modeling.app.context - create_flask_app: Starting ayx_assisted_modeling.app.context
+2026-05-26 10:05:50,640 INFO    alembic.runtime.migration - __init__: Context impl SQLiteImpl.
+2026-05-26 10:05:50,640 INFO    alembic.runtime.migration - __init__: Will assume non-transactional DDL.
+2026-05-26 10:05:50,664 INFO    alembic.runtime.migration - __init__: Context impl SQLiteImpl.
+2026-05-26 10:05:50,665 INFO    alembic.runtime.migration - __init__: Will assume non-transactional DDL.
+2026-05-26 10:06:03,202 DEBUG   telemetry - send_data: Sending data: {"schemaID": "https://git.alteryx.com/telemetry/schema-registry/raw/master/schemas/MachineLearningTools/2.json", "eventID": "938f0ef8-40ae-42ec-ad4b-714f2f0147ff", "createDateTime": "2026-05-26T10:06:02.071269+02:00", "workflowRunID": "", "modelID": "4", "sessionID": "e52aff6-af28-33f5-b5db-d77f5d61a3af", "toolID": 66, "fitToolID": "86ea49b4-95ba-4b8a-940c-c219693e6b34", "transformationConfigSet": [], "estimatorConfig": {"problemType": "Classification", "modelAlgorithm": "xgb_classifier", "modelParametersSet": [{"name": "max_depth", "value": "3"}, {"name": "learning_rate", "value": "0.1"}, {"name": "n_estimators", "value": "100"}, {"name": "gamma", "value": "0"}, {"name": "min_child_weight", "value": "1"}, {"name": "subsample", "value": "1"}, {"name": "colsample_bytree", "value": "1"}, {"name": "colsample_bylevel", "value": "1"}, {"name": "colsample_bynode", "value": "1"}, {"name": "random_state", "value": "10"}]}, "modelInfo": {"sessionType": "assisted", "targetDataType": "CATEGORICAL", "trainTime": 8.722739300006651, "numClasses": 2, "numRows": 90000, "numColumns": 13, "numBytes": 9360128}}
+2026-05-26 10:06:03,240 DEBUG   urllib3.connectionpool - _new_conn: Starting new HTTP connection (1): 127.0.0.1:5562
+2026-05-26 10:06:03,243 DEBUG   urllib3.connectionpool - _make_request: http://127.0.0.1:5562 "POST /JsonBlob HTTP/11" 200 4
+2026-05-26 10:06:03,829 WARNING Predict20 - wrapped: high_severity_claim
+2026-05-26 10:06:03,830 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 10:06:03,831 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 10:06:03,831 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 10:06:03,831 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 10:06:03,832 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 10:06:03,832 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 10:06:03,832 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 10:06:03,832 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 10:06:03,833 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 10:06:03,833 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 10:06:03,834 WARNING Predict20 - wrapped: Function get_feature_names is deprecated; get_feature_names is deprecated in 1.0 and will be removed in 1.2. Please use get_feature_names_out instead.
+2026-05-26 10:06:03,834 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 10:06:03,834 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 10:06:03,835 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 10:06:03,836 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 10:06:03,836 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 10:06:03,836 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 10:06:03,837 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 10:06:03,837 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 10:06:03,837 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 10:06:03,838 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 10:06:03,838 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+2026-05-26 10:06:03,839 WARNING Predict20 - wrapped: Function get_feature_names is deprecated; get_feature_names is deprecated in 1.0 and will be removed in 1.2. Please use get_feature_names_out instead.
+2026-05-26 10:06:03,839 WARNING Predict20 - wrapped: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
